@@ -43,8 +43,8 @@
   </tr>
   <tr>
     <td align="center">
-      <img src="./img3.png" width="90%" />
-      <p><strong>Progetto 3</strong></p>
+      <img src="./img3.gif" width="90%" />
+      <p><strong>Portfolio Undertale We-bgame</strong></p>
     </td>
     <td align="center">
       <img src="./img4.png" width="90%" />
