@@ -1,4 +1,4 @@
-<img src="./bg2.gif" alt="Portfolio GIF" style="width: 50%; height: auto;" />
+<img src="./banner_github.gif" alt="Portfolio GIF" style="width: 50%; height: auto;" />
 
 ![JavaScript](https://img.shields.io/badge/JavaScript-ES6+-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
