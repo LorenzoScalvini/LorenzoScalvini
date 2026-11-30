@@ -29,3 +29,5 @@
 ![After Effects](https://img.shields.io/badge/After_Effects-9999FF?style=for-the-badge&logo=adobeaftereffects&logoColor=white)
 
 ![](https://github-readme-stats.vercel.app/api/top-langs/?username=LorenzoScalvini&theme=dark&hide_border=true&include_all_commits=true&count_private=false&layout=compact)
+
+<video src="./asriel.mp4" controls style="width: 50%; height: auto;"></video>
